@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دعوة خطوبة</title>
+<meta name="claude:search" content="دعوة خطوبة رقمية بالعربي: بوابة تتفتح بالضغط، عد تنازلي، مكان الحفل على الخريطة وبرنامج الليلة. A digital Arabic engagement invitation with opening doors and countdown.">
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fdf5f2;--ink:#4a2838;--gold:#9c7134;--rose:#a9466a;--door:#7b3450;--line:#d8b86e;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#24121c;--ink:#f8e9e6;--gold:#d8b86e;--rose:#eca3b8;--door:#5a2439}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#24121c;--ink:#f8e9e6;--gold:#d8b86e;--rose:#eca3b8;--door:#5a2439}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.9 Tajawal,sans-serif;text-align:center}
+h1,h2,.script{font-family:'Aref Ruqaa',serif;line-height:1.5}
+h1{font-size:clamp(2.6rem,11vw,4.5rem)}h2{font-size:2rem;color:var(--gold);margin-bottom:1rem}
+section{max-width:34rem;margin:auto;padding:4rem 1.4rem}
+.arch{min-height:88vh;display:flex;flex-direction:column;justify-content:center;border:1px solid var(--gold);border-radius:18rem 18rem 0 0;margin:1rem auto;max-width:min(32rem,calc(100% - 2rem));padding:5rem 1rem 3rem;outline:1px solid var(--gold);outline-offset:6px}
+.and{color:var(--rose);font-size:2rem}
+.count{display:flex;justify-content:center;gap:.6rem}
+.count div{flex:1;border-bottom:2px solid var(--gold)}
+.count b{display:block;font-size:2.2rem;font-variant-numeric:tabular-nums}
+ol{list-style:none;padding:0;text-align:right}
+li{display:flex;gap:1.2rem;border-inline-start:2px solid var(--gold);padding:.7rem 1.2rem}
+time{color:var(--rose);font-weight:700;min-width:4.5rem}
+a.btn,button.btn{display:inline-block;margin-top:1.2rem;padding:.6rem 1.6rem;border:1px solid var(--gold);border-radius:2rem;background:none;color:var(--ink);font:500 1rem Tajawal,sans-serif;text-decoration:none;cursor:pointer}
+#gate{position:fixed;inset:0;z-index:5;border:0;padding:0;background:none;width:100%;cursor:pointer;perspective:1400px}
+.leaf{position:absolute;top:0;bottom:0;width:50%;background-color:var(--door);background-image:repeating-linear-gradient(45deg,transparent 0 22px,#d8b86e40 22px 23px),repeating-linear-gradient(-45deg,transparent 0 22px,#d8b86e40 22px 23px);transition:transform 1.6s ease-in-out;border:6px double var(--line)}
+.r{right:0;transform-origin:right}.l{left:0;transform-origin:left}
+.seal{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:11rem;height:11rem;border-radius:50%;background:#fbf8f1;color:#17284a;border:6px double #96712f;display:grid;place-content:center;font:700 1.5rem/1.6 'Aref Ruqaa',serif;transition:opacity .4s}
+.open .r{transform:rotateY(100deg)}.open .l{transform:rotateY(-100deg)}.open .seal{opacity:0}
+#music{position:fixed;left:1rem;bottom:calc(1rem + env(safe-area-inset-bottom,0px));margin:0;background:var(--bg)}
+.arch{position:relative}
+.sprig{position:absolute;width:8.5rem;pointer-events:none}
+.rings{width:8rem;margin:0 auto 1rem;fill:none;stroke:var(--gold);stroke-width:4}
+section+section::before{content:"❀ ❀ ❀";display:block;color:var(--rose);opacity:.6;margin-bottom:2rem;letter-spacing:.4rem}
+.petal{position:fixed;top:-2rem;width:.8rem;height:1.1rem;border-radius:80% 0 80% 0;background:var(--rose);opacity:.35;pointer-events:none;animation:fall linear infinite}
+@keyframes fall{to{transform:translate(4rem,110vh) rotate(420deg)}}
+@media(prefers-reduced-motion:reduce){.leaf{transition:none}.petal{display:none}}
+.arch{--lace:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' fill='none' stroke='%23b5a794' stroke-width='1.3'%3E%3Cg id='f'%3E%3Ccircle cx='32' cy='32' r='5'/%3E%3Ccircle cx='32' cy='19' r='8'/%3E%3Ccircle cx='32' cy='45' r='8'/%3E%3Ccircle cx='19' cy='32' r='8'/%3E%3Ccircle cx='45' cy='32' r='8'/%3E%3C/g%3E%3Cpath d='M0 0q16 20 0 32q16 12 0 32M64 0q-16 20 0 32q-16 12 0 32' stroke-dasharray='2 3'/%3E%3Ccircle cx='10' cy='10' r='4'/%3E%3Ccircle cx='54' cy='54' r='4'/%3E%3C/svg%3E");max-width:100%;margin:0;min-height:100vh;border:0;border-radius:0;outline:0;color:#2b2622;justify-content:flex-start;padding:4rem 3.6rem 0;background:var(--lace) left/3.2rem repeat-y,var(--lace) right/3.2rem repeat-y,#f5f1ec}
+.arch .and{color:#2b2622}.arch .rings{stroke:#a89a86}.sprig{display:none}
+.couple{width:11rem;margin:auto auto 0;display:block;opacity:.55;-webkit-mask:linear-gradient(#000 50%,transparent);mask:linear-gradient(#000 50%,transparent)}
+.hint{margin:-3rem 0 1rem;position:relative}
+.leaf{background:var(--lace,none) #f5f1ec;border-color:#b5a794}
+#gate .leaf{background-color:#f5f1ec;background-image:repeating-linear-gradient(45deg,transparent 0 22px,#b5a79455 22px 23px),repeating-linear-gradient(-45deg,transparent 0 22px,#b5a79455 22px 23px)}
+</style>
+</head>
+<body>
+<button id="gate" aria-label="افتح الدعوة"><span class="leaf r"></span><span class="leaf l"></span><span class="seal"><span id="seal"></span>افتح الدعوة</span></button>
+
+<main>
+<section class="arch">
+  <svg class="rings" viewBox="0 0 120 80" aria-hidden="true"><circle cx="45" cy="48" r="27"/><circle cx="75" cy="48" r="27"/><path d="M75 4l9 9-9 10-9-10z"/></svg>
+  <p>بسم الله، وعلى بركة الله</p>
+  <h1><span data-k="groom"></span><br><span class="and">و</span><br><span data-k="bride"></span></h1>
+  <p>جمعنا الله على خير</p>
+  <p data-k="dateText"></p>
+  <svg class="couple" viewBox="0 0 120 110" aria-hidden="true" fill="#77716a"><circle cx="74" cy="18" r="12"/><path d="M52 110V52q2-18 22-20 22 2 24 20v58z"/><circle cx="42" cy="30" r="10"/><path d="M36 22q-22 12-22 56l20-20z" opacity=".45"/><path d="M10 110q22-30 26-68h14q2 30 16 68z" opacity=".8"/></svg>
+  <p class="hint">اسحب للأسفل ⌄</p>
+</section>
+<section>
+  <p class="script" style="font-size:1.5rem">﴿وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً﴾</p>
+  <p>الروم: ٢١</p>
+</section>
+<section>
+  <h2>أهلنا وحبايبنا</h2>
+  <p>الفرحة ما تكملش غير بيكم. يشرفنا ويسعدنا حضوركم تشاركونا فرحة خطوبتنا.</p>
+</section>
+<section>
+  <h2>فاضل على الخطوبة</h2>
+  <div class="count" id="count" aria-live="off"></div>
+</section>
+<section>
+  <h2>المكان</h2>
+  <p class="script" style="font-size:1.7rem" data-k="venue"></p>
+  <p data-k="address"></p>
+  <a class="btn" id="map" target="_blank" rel="noopener">افتح الموقع على الخريطة</a>
+</section>
+<section>
+  <h2>برنامج الليلة</h2>
+  <ol id="program"></ol>
+</section>
+<section>
+  <h2>وجودكم أحلى هدية</h2>
+  <p class="script">ربنا يتمم لهم على خير</p>
+</section>
+</main>
+<button class="btn" id="music" hidden>شغّل الموسيقى</button>
+
+<script>
+// ✏️ غيّر بياناتك هنا بس
+const C = {
+  groom: "مصطفي",
+  bride: "تقي",
+  date: "2026-12-18T18:00:00+02:00",
+  dateText: "الجمعة ١٨ ديسمبر ٢٠٢٦، الساعة ٦ مساءً",
+  venue: "قاعة الماسة",
+  address: "المريوطية، أبو النمرس، الجيزة",
+  map: "https://maps.google.com/maps?q=%D9%82%D8%A7%D8%B9%D9%87%2B%D8%A7%D9%84%D9%85%D8%A7%D8%B3%D9%87%2B%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%88%D8%B7%D9%8A%D9%87%2BAbu%2BEl%2BNumrus%2C%2B%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9%2C%2BEG&sll=29.954360961914062,31.178367614746094",
+  music: "", // ملف صوت بصيغة data: أو اسم ملف مرفوع جنب الصفحة
+  program: [["٦:٠٠ م","استقبال المعازيم"],["٧:٠٠ م","لبس الشبكة"],["٨:٠٠ م","العشاء"],["٩:٠٠ م","السهرة"]]
+};
+const $ = id => document.getElementById(id);
+document.querySelectorAll("[data-k]").forEach(e => e.textContent = C[e.dataset.k]);
+$("seal").textContent = C.groom + " و " + C.bride;
+$("map").href = C.map;
+$("program").innerHTML = C.program.map(p => `<li><time>${p[0]}</time><span>${p[1]}</span></li>`).join("");
+function tick(){
+  let s = Math.max(0, Math.floor((new Date(C.date) - Date.now()) / 1000));
+  const v = [["يوم",s/86400],["ساعة",s%86400/3600],["دقيقة",s%3600/60],["ثانية",s%60]];
+  $("count").innerHTML = v.map(([n,x]) => `<div><b>${Math.floor(x)}</b>${n}</div>`).join("");
+}
+tick(); setInterval(tick, 1000);
+// ورد الأركان والبتلات
+const bloom = (x,y,r) => `<g transform="translate(${x} ${y}) scale(${r})">` + [0,72,144,216,288].map(a => `<ellipse cy="-11" rx="9" ry="12" transform="rotate(${a})" fill="var(--rose)" opacity=".75"/>`).join("") + `<circle r="6" fill="var(--gold)"/></g>`;
+const sprig = `<path d="M8 112Q20 30 112 8M22 68q22 0 30 18M50 36q4 20 24 26" fill="none" stroke="var(--gold)" stroke-width="2"/>` + bloom(30,42,1.2) + bloom(72,20,.8) + bloom(14,84,.7) + bloom(52,88,.5) + bloom(76,62,.45);
+["top:3rem;left:-.8rem","top:3rem;right:-.8rem;transform:scaleX(-1)","bottom:-.8rem;left:-.8rem;transform:scaleY(-1)","bottom:-.8rem;right:-.8rem;transform:scale(-1)"].forEach(p => document.querySelector(".arch").insertAdjacentHTML("beforeend", `<svg class="sprig" style="${p}" viewBox="0 0 120 120" aria-hidden="true">${sprig}</svg>`));
+for (let i = 0; i < 14; i++) {
+  const e = document.createElement("i");
+  e.className = "petal";
+  e.style.cssText = `left:${Math.random()*95}%;animation-duration:${8+Math.random()*8}s;animation-delay:-${Math.random()*12}s`;
+  document.body.append(e);
+}
+const audio = C.music ? new Audio(C.music) : null, m = $("music");
+function label(){ m.textContent = audio.paused ? "شغّل الموسيقى" : "وقّف الموسيقى"; }
+if (audio) { audio.loop = true; audio.onplay = audio.onpause = label; m.onclick = () => audio.paused ? audio.play() : audio.pause(); }
+document.body.style.overflow = "hidden";
+$("gate").onclick = () => {
+  $("gate").classList.add("open");
+  document.body.style.overflow = "";
+  if (audio) { m.hidden = false; audio.play().catch(() => {}); }
+  setTimeout(() => $("gate").remove(), 1700);
+};
+</script>
+</body>
+</html>
